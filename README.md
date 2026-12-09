@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**manyavishwakarma03-gif/manyavishwakarma03-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Manya Vishwakarma 👋
 
-Here are some ideas to get you started:
+### 🎓 B.Tech CSE Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile! 💻
+
+I'm a Computer Science student passionate about technology, programming and web development.
+
+🌱 **Currently Learning**
+- C++
+- HTML & CSS
+- JavaScript
+- MERN Stack Development
+
+💡 **About Me**
+- 🎓 B.Tech Computer Science Student
+- 💻 Exploring Web Development
+- 🚀 Building my first projects
+- 🤖 Interested in Artificial Intelligence
+- 📚 Learning something new every day
+
+🛠️ **Technologies & Tools**
+
+- HTML
+- C++
+- Git & GitHub
+- VS Code
+
+📂 **My Projects**
+- Personal HTML Resume Website
+
+🎯 **My Goals**
+- Improve my programming skills
+- Build real-world projects
+- Learn Full Stack Web Development
+- Prepare for Software Developer Placements
+
+---
+
+### ✨ Thank You for Visiting My Profile!
+
+⭐ Keep Learning | Keep Building | Keep Growing
